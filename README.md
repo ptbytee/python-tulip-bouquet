@@ -45,6 +45,27 @@ bouquet wrapping.
 - SHIFT + S: Export compressed video
 - ESC: Exit
 
-## Author
+## Credits & Acknowledgments
 
-Created by diamondart.dev
+This project is based on code created by another developer.
+
+I explored this project as part of my Python learning
+journey to better understand graphics, animations,
+and creative programming.
+
+GitHub: [@ptbytee](https://github.com/ptbytee)
+
+Original Creator: [Creator's Name]
+Original Source: [Link to Original Project]## Credits & Acknowledgments
+
+This project is based on code created by another developer.
+
+I explored this project as part of my Python learning
+journey to better understand graphics, animations,
+and creative programming.
+
+GitHub: [@ptbytee](https://github.com/ptbytee)
+
+Original Source: [https://halilcolak.vercel.app/en/kaynak-kodlar]
+
+
